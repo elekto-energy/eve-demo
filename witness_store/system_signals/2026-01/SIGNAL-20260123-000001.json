@@ -1,0 +1,13 @@
+{
+  "signal_id": "SIGNAL-20260123-000001",
+  "event": "SYSTEM_HEARTBEAT",
+  "chain": "GLOBAL",
+  "emitter": "test_clean_build",
+  "severity": "INFO",
+  "timestamp": "2026-01-23T19:09:21.058081",
+  "reason": "Verification test",
+  "details": {},
+  "notes": "",
+  "session_id": null,
+  "correlation_id": null
+}

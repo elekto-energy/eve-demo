@@ -1,0 +1,68 @@
+﻿{
+    "version":  "1.0.0",
+    "name":  "EVE",
+    "source":  "D:/EVE11 (Session 14)",
+    "description":  "Evidence \u0026 Verification Engine - Clean Build",
+    "created":  "2026-01-23",
+    "policies":  [
+                     "POL-017",
+                     "POL-018"
+                 ],
+    "components":  {
+                       "trinity":  {
+                                       "llm_router":  {
+                                                          "status":  "LOCKED",
+                                                          "original_version":  "14.3",
+                                                          "source":  "llm_router_v14.py",
+                                                          "cas":  true
+                                                      }
+                                   },
+                       "observers":  {
+                                         "meta_cognition":  {
+                                                                "status":  "LOCKED",
+                                                                "source":  "meta_cognition_v14.py"
+                                                            },
+                                         "aipe_engine":  {
+                                                             "status":  "LOCKED",
+                                                             "pol017":  "compliant",
+                                                             "source":  "aipe_engine_v2.py"
+                                                         }
+                                     },
+                       "cas":  {
+                                   "events":  {
+                                                  "status":  "LOCKED"
+                                              },
+                                   "emitter":  {
+                                                   "status":  "LOCKED"
+                                               },
+                                   "payloads":  {
+                                                    "status":  "LOCKED"
+                                                }
+                               },
+                       "factory":  {
+                                       "compliance_factory":  {
+                                                                  "xvault":  true,
+                                                                  "status":  "LOCKED",
+                                                                  "original_version":  "1.4.0",
+                                                                  "source":  "compliance_factory_v14.py",
+                                                                  "cas":  true
+                                                              },
+                                       "code_factory":  {
+                                                            "status":  "LOCKED",
+                                                            "original_version":  "14.4",
+                                                            "source":  "code_factory_v14.py",
+                                                            "cas":  true
+                                                        }
+                                   },
+                       "routing":  {
+                                       "intent_parser":  {
+                                                             "status":  "LOCKED",
+                                                             "source":  "intent_parser_v14.py"
+                                                         },
+                                       "action_router":  {
+                                                             "status":  "LOCKED",
+                                                             "source":  "action_router_v14.py"
+                                                         }
+                                   }
+                   }
+}
