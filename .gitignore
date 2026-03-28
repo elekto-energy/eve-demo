@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# EVE runtime data — do not commit audit logs or sealed entries
+witness_store/audit_log/*.json
+witness_store/audit_log/.chain_seal
+witness_store/decisions/
+witness_store/evidence_packs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+*.key

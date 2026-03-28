@@ -1,13 +1,2 @@
-﻿# ========================================================================
-# EVE â€” Evidence & Verification Engine
-# ========================================================================
-# Clean Build v1.0.0
-# Created: 2026-01-23
-# Source: D:\EVE11 (Session 14 Migration)
-# ========================================================================
-
-EVE_VERSION = "1.0.0"
-
-__all__ = [
-    "EVE_VERSION",
-]
+# EVE — Evidence & Verification Engine
+EVE_VERSION = "2.0.0-clean"

@@ -1,0 +1,15 @@
+{
+  "signal_id": "SIGNAL-20260328-000002",
+  "event": "CHAIN_OK",
+  "chain": "TRINITY",
+  "emitter": "action_router",
+  "severity": "INFO",
+  "timestamp": "2026-03-28T08:31:30.148615",
+  "reason": "",
+  "details": {
+    "intent": "explain"
+  },
+  "notes": "",
+  "session_id": null,
+  "correlation_id": null
+}

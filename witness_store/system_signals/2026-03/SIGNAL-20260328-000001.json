@@ -1,0 +1,16 @@
+{
+  "signal_id": "SIGNAL-20260328-000001",
+  "event": "COMPONENT_READY",
+  "chain": "SYSTEM",
+  "emitter": "action_router",
+  "severity": "INFO",
+  "timestamp": "2026-03-28T08:30:59.365276",
+  "reason": "",
+  "details": {
+    "component": "ActionRouter",
+    "version": "clean"
+  },
+  "notes": "",
+  "session_id": null,
+  "correlation_id": null
+}

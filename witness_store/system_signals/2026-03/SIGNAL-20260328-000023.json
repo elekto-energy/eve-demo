@@ -1,0 +1,16 @@
+{
+  "signal_id": "SIGNAL-20260328-000023",
+  "event": "COMPONENT_READY",
+  "chain": "SYSTEM",
+  "emitter": "orchestrator",
+  "severity": "INFO",
+  "timestamp": "2026-03-28T09:18:30.356794",
+  "reason": "",
+  "details": {
+    "component": "Orchestrator",
+    "version": "2.0-clean"
+  },
+  "notes": "",
+  "session_id": null,
+  "correlation_id": null
+}

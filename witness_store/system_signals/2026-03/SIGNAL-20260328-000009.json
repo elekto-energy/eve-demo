@@ -1,0 +1,16 @@
+{
+  "signal_id": "SIGNAL-20260328-000009",
+  "event": "CHAIN_OK",
+  "chain": "TRINITY",
+  "emitter": "orchestrator",
+  "severity": "INFO",
+  "timestamp": "2026-03-28T08:44:24.881070",
+  "reason": "",
+  "details": {
+    "intent": "claude",
+    "tier": "tier2_32b"
+  },
+  "notes": "",
+  "session_id": null,
+  "correlation_id": null
+}
